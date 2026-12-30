@@ -1,6 +1,6 @@
-# fish-style-hud
+# ultrafish
 
-A silent, terminal-only style meter for Fish, docked in the bottom-right corner.
+A terminal-only style meter for Fish, docked in the bottom-right corner.
 
     ┌─ DECENT ─────────────┐
     │ STYLE        262 x4  │

@@ -1,0 +1,12 @@
+# Copy to ~/.config/fish-style-hud/config. Read once at startup.
+compact = false        # true = 3 rows instead of 6 (automatic below 20 rows)
+combo_window = 30      # seconds to keep a streak alive
+notice_seconds = 4
+
+points.PIPE = 25
+points.SEARCH = 20
+
+# Defining any rank replaces the whole list: rank = <score> <name>
+# rank = 0 DORMANT
+# rank = 100 DECENT
+# rank = 4000 ANARCHIC
